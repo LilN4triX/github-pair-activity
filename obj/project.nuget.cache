@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "gAG1jFpLHIg=",
+  "dgSpecHash": "4HfszX0dAX8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Natalie Regodos\\CampusMvc\\CampusMvc.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Windows 11Pro\\github-pair-activity\\CampusMvc.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Windows 11Pro\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Windows 11Pro\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Windows 11Pro\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\Windows 11Pro\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
   "logs": []
 }

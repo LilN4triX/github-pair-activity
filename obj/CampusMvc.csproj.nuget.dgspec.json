@@ -1,25 +1,32 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Natalie Regodos\\CampusMvc\\CampusMvc.csproj": {}
+    "C:\\Users\\Windows 11Pro\\github-pair-activity\\CampusMvc.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Natalie Regodos\\CampusMvc\\CampusMvc.csproj": {
+    "C:\\Users\\Windows 11Pro\\github-pair-activity\\CampusMvc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Natalie Regodos\\CampusMvc\\CampusMvc.csproj",
+        "projectUniqueName": "C:\\Users\\Windows 11Pro\\github-pair-activity\\CampusMvc.csproj",
         "projectName": "CampusMvc",
-        "projectPath": "C:\\Users\\Natalie Regodos\\CampusMvc\\CampusMvc.csproj",
-        "packagesPath": "C:\\Users\\Natalie Regodos\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Natalie Regodos\\CampusMvc\\obj\\",
+        "projectPath": "C:\\Users\\Windows 11Pro\\github-pair-activity\\CampusMvc.csproj",
+        "packagesPath": "C:\\Users\\Windows 11Pro\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Windows 11Pro\\github-pair-activity\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\Natalie Regodos\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Windows 11Pro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -56,6 +63,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[10.0.15, 10.0.15]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
