@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CampusMvc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cab2b6122b5c876e2f29ce2e354ccf4f840f40eb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c162fc158b3ed31fa2018465c512b3c5dee78eac")]
 [assembly: System.Reflection.AssemblyProductAttribute("CampusMvc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CampusMvc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
